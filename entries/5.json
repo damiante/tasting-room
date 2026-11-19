@@ -1,0 +1,28 @@
+{
+  "number": 5,
+  "title": "Travla Australian lager",
+  "category": "beer",
+  "date": "2026-11-19",
+  "rating": 2,
+  "details": {
+    "Brewery": "Travla",
+    "Style": "Australian lager",
+    "ABV": "3.5%",
+    "Origin": "Echuca, Victoria"
+  },
+  "profile": {
+    "Bitter": 2,
+    "Hoppy": 2,
+    "Malty": 4,
+    "Roasty": 0,
+    "Fruity": 3,
+    "Sour": 3
+  },
+  "notes": "<p dir=\"auto\">It reminds me of like a Carlton Draught which I think is what they're going for, but it has that unmistakable \"light beer\" taste. I find that these beers are slightly sweet/sour in a way I don't like.</p>",
+  "ingredients": "",
+  "method": "",
+  "image": "images/5.jpg",
+  "link": null,
+  "ref": {},
+  "slug": "travla-australian-lager"
+}
