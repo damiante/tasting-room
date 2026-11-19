@@ -1,0 +1,28 @@
+{
+  "number": 7,
+  "title": "Stomping Ground Gipps St. Pale Ale",
+  "category": "beer",
+  "date": "2026-11-19",
+  "rating": 3,
+  "details": {
+    "Brewery": "Stomping Ground",
+    "Style": "Pale Ale",
+    "ABV": "5.2%",
+    "Origin": "Collingwood, Victoria"
+  },
+  "profile": {
+    "Bitter": 2,
+    "Hoppy": 4,
+    "Malty": 1,
+    "Roasty": 0,
+    "Fruity": 5,
+    "Sour": 1
+  },
+  "notes": "<p dir=\"auto\">I like Stomping Ground as a brewer. I also like Pale Ales. It's very like floral and hoppy. I like beers that have an intense flavour like this.</p>",
+  "ingredients": "",
+  "method": "",
+  "image": "images/7.jpg",
+  "link": null,
+  "ref": {},
+  "slug": "stomping-ground-gipps-st-pale-ale"
+}
