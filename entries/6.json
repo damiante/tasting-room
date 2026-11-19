@@ -1,0 +1,28 @@
+{
+  "number": 6,
+  "title": "Coors Original",
+  "category": "beer",
+  "date": "2026-11-19",
+  "rating": 2,
+  "details": {
+    "Brewery": "Coors",
+    "Style": "Fuck if I know, American?",
+    "ABV": "5%",
+    "Origin": "\"Product of Australia\""
+  },
+  "profile": {
+    "Bitter": 3,
+    "Hoppy": 3,
+    "Malty": 3,
+    "Roasty": 1,
+    "Fruity": 2,
+    "Sour": 1
+  },
+  "notes": "<p dir=\"auto\">Interestingly enough I thought this was American but the label says it was produced in Australia. It seems that Coopers is making it as a white label or according to the American recipe and distributing it here under the brand. Anyway it tastes like beer, nothing special.</p>",
+  "ingredients": "",
+  "method": "",
+  "image": null,
+  "link": null,
+  "ref": {},
+  "slug": "coors-original"
+}
