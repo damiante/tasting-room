@@ -1,0 +1,28 @@
+{
+  "number": 8,
+  "title": "Moon Dog Old Mate Pale Ale",
+  "category": "beer",
+  "date": "2026-11-19",
+  "rating": 3,
+  "details": {
+    "Brewery": "Moon Dog",
+    "Style": "Pale Ale",
+    "ABV": "4.5%",
+    "Origin": "Melbourne, Victoria"
+  },
+  "profile": {
+    "Bitter": 1,
+    "Hoppy": 1,
+    "Malty": 3,
+    "Roasty": 0,
+    "Fruity": 4,
+    "Sour": 2
+  },
+  "notes": "<p dir=\"auto\">Interestingly peachy flavour, like the peach skin where it has a kind of astringency to it. It's interesting, I don't think I dislike it, but it's a super weird pale ale.</p>",
+  "ingredients": "",
+  "method": "",
+  "image": "images/8.jpg",
+  "link": null,
+  "ref": {},
+  "slug": "moon-dog-old-mate-pale-ale"
+}
